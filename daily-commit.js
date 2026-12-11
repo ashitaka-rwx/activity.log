@@ -40,7 +40,7 @@ async function main() {
     // Step 3: Git add
     log("STEP 3: Adding files to Git...");
 
-    run("git add activity.log");
+    run("git add .");
 
     // Step 4: Git commit
     log("STEP 4: Creating commit...");
